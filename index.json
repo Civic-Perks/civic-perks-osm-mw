@@ -4,28 +4,28 @@
   "iso": "MW",
   "name": "Malawi"
  },
- "at": "2026-12-09T17:43:40Z",
+ "at": "2026-12-23T11:32:35Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 27239,
+ "count": 27240,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 14178,
-   "bytes": 899728,
+   "count": 14180,
+   "bytes": 899764,
    "south": -17.1311,
-   "north": -14.5305
+   "north": -14.5304
   },
   {
    "file": "places/part-0002.json",
-   "count": 13061,
-   "bytes": 860296,
-   "south": -14.5306,
+   "count": 13060,
+   "bytes": 860238,
+   "south": -14.5305,
    "north": -9.2776
   }
  ],
- "bytes": 1760024,
+ "bytes": 1760002,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -36,15 +36,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 2590,
-    "bytes": 171486,
+    "bytes": 171495,
     "south": -17.1232,
     "north": -9.4978
    }
   ],
-  "bytes": 171486
+  "bytes": 171495
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T11:32:35Z",
+  "count": 244,
+  "routes": 7,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-mw",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 3956
+ "cells": 3949
 }

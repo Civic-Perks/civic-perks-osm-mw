@@ -1,25 +1,25 @@
 {
  "schema": "civic-perks.osm-places/cell/1../index/1",
- "at": "2026-12-10T10:02:23.416Z",
+ "at": "2026-12-23T11:32:42.562Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
  "counts": {
   "cities": 0,
   "placesRead": 0,
-  "places": 27239,
-  "cells": 3956,
+  "places": 27240,
+  "cells": 3949,
   "withoutKind": 0,
   "droppedByCellCap": 0,
   "unchangedCells": 0,
   "countries": 1,
-  "placesFromCountries": 27239
+  "placesFromCountries": 27240
  },
  "countries": [
   "MW"
  ],
  "grid": "0.01 degrees; a file is named south,west,north,east",
- "largestBytes": 21945,
+ "largestBytes": 21791,
  "largestFile": "-15.79,35.00,-15.78,35.01.json",
  "maxBytes": 1000000,
  "merged": false
